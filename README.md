@@ -1,4 +1,4 @@
-# SIMULATION-OF-AN-ETCH-PROFILE-IN-A-SILICON-SUBSTRATE-USING-SEMULATOR-3D
+ # SIMULATION-OF-AN-ETCH-PROFILE-IN-A-SILICON-SUBSTRATE-USING-SEMULATOR-3D
 EXPERIMENT NO. 4 SIMULATION OF AN ETCH PROFILE IN A SILICON SUBSTRATE USING SEMULATOR 3D
 
 ## Aim
@@ -56,10 +56,7 @@ Create a simple opening in a masking layer over silicon and etch the exposed sil
 Discuss the effect of increasing etch depth on the feature geometry. For the lateral-etch comparison, explain how lateral material removal changes the sidewall shape and feature dimensions. If the software does not expose a lateral-etch parameter in the selected model, perform only the depth comparison and mark the lateral comparison as 'Not supported by selected template'.
 
 ## Output to be attached
-•	Screenshot of the mask/layout and process sequence.
-•	3D view of the etched silicon structure for each run.
-•	Cross-sectional view with depth and width measurements, where available.
-•	A brief comparison of the profile shapes.
+<img width="475" height="206" alt="image" src="https://github.com/user-attachments/assets/dc27f0f4-c8a2-4c47-ab0f-51e400c8b2e3" />
 
 ## Result
 A masked silicon etch process was simulated in SEMulator 3D. The 3D and cross-sectional profiles were inspected, and the influence of the selected etch parameters was documented.
